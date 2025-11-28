@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_quickcheck_book</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5f3d3d6b-109c-4f9f-a39f-bec6044a4b9c</testCaseGuid>
+</TestCaseEntity>
